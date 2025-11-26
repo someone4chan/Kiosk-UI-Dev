@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="en">
+
+  
+<!-- Mirrored from www.xn--b3c3da.com/haclc/landing-page-1.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 09 Nov 2022 02:08:03 GMT -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1">
+    <base #href="" />
+
+    <title>Landing Page 1 - Ace Admin</title>
+
+    <!-- include common vendor stylesheets & fontawesome -->
+    <link rel="stylesheet" type="text/css" href="node_modules/bootstrap/dist/css/bootstrap.css">
+
+    <link rel="stylesheet" type="text/css" href="node_modules/%40fortawesome/fontawesome-free/css/fontawesome.css">
+    <link rel="stylesheet" type="text/css" href="node_modules/%40fortawesome/fontawesome-free/css/regular.css">
+    <link rel="stylesheet" type="text/css" href="node_modules/%40fortawesome/fontawesome-free/css/brands.css">
+    <link rel="stylesheet" type="text/css" href="node_modules/%40fortawesome/fontawesome-free/css/solid.css">
+
+
+
+    <!-- include vendor stylesheets used in "Landing Page 1" page. see "/views//pages/partials/landing-page-1/@vendor-stylesheets.hbs" -->
+    <link rel="stylesheet" type="text/css" href="node_modules/aos/dist/aos.css">
+
+
+    <!-- include fonts -->
+    <link rel="stylesheet" type="text/css" href="dist/css/ace-font.css">
+
+
+
+    <!-- ace.css -->
+    <link rel="stylesheet" type="text/css" href="dist/css/ace.css">
+
+
+    <!-- favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+    <!-- "Landing Page 1" page styles, specific to this page for demo only -->
+    <link rel="stylesheet" type="text/css" href="views/pages/landing-page-1/%40page-style.css">
+    <link rel="stylesheet" type="text/css" href="dist/css/ace-themes.css">
+
+  </head>
+
+  <body>
+    <div class="body-container">
+      <div class="pos-abs" id="scroll-down"></div>
+      <div class="pos-abs" id="scroll-up"></div>
+
+      <nav class="navbar navbar-expand-lg navbar-darkblue" id="navbar-dark">
+        <div class="navbar-inner">
+          <div class="container">
+
+
+            
+
+
+            <div class="navbar-intro justify-content-xl-between bgc-transparent">
+              <a class="navbar-brand text-white text-180" href="#">
+                <i class="fa fa-leaf text-105 text-green-l5 mr-1"></i>
+                <span>ACE</span>
+                <span class="text-70">Application</span>
+              </a><!-- /.navbar-brand -->
+            </div><!-- /.navbar-intro -->
+
+
+            <div class="navbar-menu collapse navbar-collapse navbar-backdrop " id="navbarMenu1-dark">
+
+
+            </div><!-- /.navbar-menu.navbar-collapse -->
+
+
+            <button type="button" class="d-style btn btn-burger static collapsed mr-2 px-4 navbar-toggler d-flex d-lg-none" data-toggle="collapse" data-target="#navbarMenu2-dark" aria-controls="navbarMenu2-dark" aria-expanded="false" aria-label="Toggle navbar menu">
+              <i class="fa fa-caret-down d-collapsed text-80"></i>
+              <i class="fa fa-caret-up d-n-collapsed text-80"></i>
+
+              <i class="fa fa-user ml-2"></i>
+            </button><!-- mobile navbar toggler button -->
+
+
+            <div class="navbar-menu collapse navbar-collapse navbar-backdrop" id="navbarMenu2-dark">
+              <div class="navbar-nav">
+                <ul class="nav nav-compact">
+
+                  <li class="nav-item dropdown px-lg-2 d-lg-flex flex-column justify-content-center">
+                    <a class="d-none d-lg-block h-auto btn btn-outline-white btn-bold radius-round border-2 dropdown-toggle px-2 px-xl-3" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                      Login
+                    </a>
+
+                    <a class="d-lg-none nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                      <i class="fa fa-caret-right bgc-white text-blue radius-round py-2 px-3 mr-2"></i>
+                      Login
+                    </a>
+
+                    <div style="width: 20rem;" data-display="static" class="dropdown-menu dropdown-menu-right overflow-hidden dropdown-animated animated-2 shadow radius-1 p-2 p-lg-0 border-0 mt-lg-n1 mr-lg-n2">
+                      <!-- login dialog -->
+                      <h4 class="text-120 mb-3 text-secondary-d3 px-3 mt-3 mb-2">Please enter your details</h4>
+                      <hr class="border-dotted brc-default-l2" />
+                      <form class="dropdown-clickable text-grey-d2">
+                        <div class="dropdown-body my-25">
+                          <div class="form-group mx-3">
+                            <div class="d-flex align-items-center input-floating-label text-blue-m1 brc-blue-m2">
+                              <input placeholder="Username" type="text" class="form-control pr-4 shadow-none" autocomplete="off" />
+                              <i class="fa fa-user text-grey-m2 ml-n4"></i>
+                              <label class="floating-label text-grey-l1 ml-n3">Username</label>
+                            </div>
+                          </div>
+
+                          <div class="form-group mx-3">
+                            <div class="d-flex align-items-center input-floating-label text-blue-m1 brc-blue-m2">
+                              <input placeholder="Password" type="password" class="form-control pr-4 shadow-none" autocomplete="off" />
+                              <i class="fa fa-key text-grey-m2 ml-n4"></i>
+                              <label class="floating-label text-grey-l1 ml-n3">Password</label>
+                            </div>
+                          </div>
+
+
+                        <div class="dropdown-footer text-center py-25 bgc-default-l4 border-t-1 brc-default-l2">
+                          <button type="button" class="btn px-4 py-15 text-95 btn-blue" data-dismiss="dropdown">
+                            Login
+                          </button>
+
+                        </div>
+                      </form>
+                    </div>
+                  </li>
+
+
+
+                </ul>
+              </div>
+            </div><!-- .navbar-menu -->
+
+
+
+          </div><!-- /.container -->
+        </div><!-- /.navbar-inner -->
+      </nav>
+      <nav class="navbar navbar-expand-lg navbar-white d-none" id="navbar-light">
+        <div class="navbar-inner">
+          <div class="container">
+
+
+            <button type="button" class="btn btn-burger burger-times static navbar-toggler collapsed d-flex d-lg-none ml-2" data-toggle="collapse" data-target="#navbarMenu1-light" aria-controls="navbarMenu1-light" aria-expanded="false" aria-label="Toggle navbar menu">
+              <span class="bars text-dark-tp3"></span>
+            </button><!-- mobile navbar toggler button -->
+
+
+            <div class="navbar-intro justify-content-xl-between border-0 w-auto">
+              <a class="navbar-brand text-dark-tp3 text-180" href="#">
+                <i class="fa fa-leaf text-105 text-success-m2 mr-1"></i>
+                <span>ACE</span>
+                <span class="text-70">Application</span>
+              </a><!-- /.navbar-brand -->
+            </div><!-- /.navbar-intro -->
+
+
+
+            <div class="navbar-menu collapse navbar-collapse navbar-backdrop " id="navbarMenu1-light">
+
+              <div class="navbar-nav">
+                <ul class="nav nav-compact-3">
+
+                  <li class="nav-item dropdown dropdown-mega pos-rel dropdown-hover">
+                    <a class="btn btn-white btn-text-dark btn-h-default btn-a-default border-0 dropdown-toggle" href="#" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                      <i class="fa fa-list-alt mr-2 d-lg-none"></i>
+                      Mega
+                      <i class="caret fa fa-angle-down d-none d-lg-block"></i>
+                      <i class="caret fa fa-angle-left d-block d-lg-none"></i>
+                    </a>
+                    <div class="p-0 dropdown-menu dropdown-center dropdown-lg border-0 shadow border-t-2 brc-primary-m2 radius-b-2 mt-1 mt-lg-3">
+                      <div class="row mx-0">
+                        <div class="bgc-white col-lg-6 col-12 p-2 p-lg-3 p-xl-4">
+                          <div class="d-flex align-items-center">
+                            <div class="pos-rel">
+                              <i class="bgc-blue-l3 w-4 h-4 radius-round position-r mr-2 mt-25"></i>
+                              <i class="fa fa-edit text-160 text-blue mr-2 mb-3 w-6 h-6 radius-round text-center pt-1 pos-rel"></i>
+                            </div>
+                            <div>
+                              <a href="#" class="d-block py-1px px-1 radius-1 no-underline text-dark-tp3 text-600 bgc-h-primary-l2 text-95">
+                                New Post
+                              </a>
+                              <p class="text-dark-tp4 pl-1">
+                                Praesent commodo cursus...
+                              </p>
+                            </div>
+                          </div>
+
+                          <div class="d-flex align-items-center">
+                            <div class="pos-rel">
+                              <i class="bgc-green-l3 w-4 h-4 radius-round position-r mr-2 mt-25"></i>
+                              <i class="far fa-comments text-160 text-green mr-2 mb-3 w-6 h-6 radius-round text-center pt-1 pos-rel"></i>
+                            </div>
+                            <div>
+                              <a href="#" class="d-block py-1px px-1 radius-1 no-underline text-dark-tp3 text-600 bgc-h-primary-l2 text-95">
+                                Comments
+                              </a>
+                              <p class="text-dark-tp4 pl-1">
+                                Donec id elit non mi...
+                              </p>
+                            </div>
+                          </div>
+
+                          <div class="d-flex align-items-center">
+                            <div class="pos-rel">
+                              <i class="bgc-orange-l3 w-4 h-4 radius-round position-r mr-2 mt-25"></i>
+                              <i class="far fa-star text-160 text-orange-d2 mr-2 mb-3 w-6 h-6 radius-round text-center pt-1 pos-rel"></i>
+                            </div>
+
+                            <div>
+                              <a href="#" class="d-block py-1px px-1 radius-1 no-underline text-dark-tp3 text-600 bgc-h-primary-l2 text-95">
+                                Favorites
+                              </a>
+                              <p class="text-dark-tp4 pl-1">
+                                Commodo tortor mauri...
+                              </p>
+                            </div>
+                          </div>
+                        </div><!-- .col:mega links -->
+
+                        <div class="bgc-white col-lg-6 col-12 p-2 p-lg-3 p-xl-4">
+                          <div class="d-flex align-items-center">
+                            <div class="pos-rel">
+                              <i class="bgc-blue-l3 w-4 h-4 radius-round position-r mr-2 mt-25"></i>
+                              <i class="fa fa-globe text-160 text-blue mr-2 mb-3 w-6 h-6 radius-round text-center pt-1 pos-rel"></i>
+                            </div>
+                            <div>
+                              <a href="#" class="d-block py-1px px-1 radius-1 no-underline text-dark-tp3 text-600 bgc-h-primary-l2 text-95">
+                                Links
+                              </a>
+                              <p class="text-dark-tp4 pl-1">
+                                Praesent commodo cursus...
+                              </p>
+                            </div>
+                          </div>
+
+                          <div class="d-flex align-items-center">
+                            <div class="pos-rel">
+                              <i class="bgc-purple-l3 w-4 h-4 radius-round position-r mr-2 mt-25"></i>
+                              <i class="far fa-copy text-160 text-purple mr-2 mb-3 w-6 h-6 radius-round text-center pt-1 pos-rel"></i>
+                            </div>
+                            <div>
+                              <a href="#" class="d-block py-1px px-1 radius-1 no-underline text-dark-tp3 text-600 bgc-h-primary-l2 text-95">
+                                Documents
+                              </a>
+                              <p class="text-dark-tp4 pl-1">
+                                Donec id elit non mi...
+                              </p>
+                            </div>
+                          </div>
+
+                          <div class="d-flex align-items-center">
+                            <div class="pos-rel">
+                              <i class="bgc-red-l3 w-4 h-4 radius-round position-r mr-2 mt-25"></i>
+                              <i class="fa fa-list text-160 text-danger mr-2 mb-3 w-6 h-6 radius-round text-center pt-1 pos-rel"></i>
+                            </div>
+                            <div>
+                              <a href="#" class="d-block py-1px px-1 radius-1 no-underline text-dark-tp3 text-600 bgc-h-primary-l2 text-95">
+                                Mega Menu
+                              </a>
+                              <p class="text-dark-tp4 pl-1">
+                                Commodo tortor mauri...
+                              </p>
+                            </div>
+                          </div>
+                        </div><!-- .col:mega links -->
+                      </div><!-- .row: mega -->
+
+
+                      <div class="px-4 mx-0 order-first order-lg-last bgc-primary-l4 border-t-1 brc-secondary-l2">
+                        <div class="py-3">
+                          <button class="mx-2px btn px-25 py-2 text-100 btn-blue radius-round px-4 border-2">
+                            Get Started Now
+                          </button>
+
+                          <div class="d-block d-md-inline-block mt-3 mt-md-0">
+                            <span class="text-dark-tp3 ml-3">
+                                    or call us now to learn more
+                                  </span>
+
+                            <b class="text-600">
+                              111-222-333
+                            </b>
+                          </div>
+                        </div>
+                      </div><!-- .row:megamenu big buttons -->
+                    </div>
+                  </li>
+
+                  <li class="nav-item dropdown mx-1px">
+                    <a class="btn btn-white btn-text-dark btn-h-default btn-a-default border-0" href="#">
+                      <i class="fa fa-magic mr-15 opacity-1"></i> Features
+                    </a>
+                  </li>
+
+                  <li class="nav-item dropdown mx-1px">
+                    <a class="btn btn-white btn-h-default btn-a-default border-0" href="#">
+                      Contact
+                    </a>
+                  </li>
+
+                  <li class="nav-item ml-xl-2">
+                    <a class="btn btn-lighter-orange text-orange-d3 border-1 d-none d-lg-inline-flex" href="#">
+                      *Special Offer*
+                    </a>
+                    <a class="btn btn-lighter-orange text-orange-d3 d-lg-none" href="#">
+                      *Special Offer*
+                    </a>
+                  </li>
+                </ul><!-- /.navbar-nav menu -->
+              </div><!-- /.navbar-nav -->
+
+            </div><!-- /.navbar-menu.navbar-collapse -->
+
+
+
+            <button type="button" class="d-style mr-2 px-4 navbar-toggler btn btn-burger static collapsed d-flex d-lg-none" data-toggle="collapse" data-target="#navbarMenu2-light" aria-controls="navbarMenu2-light" aria-expanded="false" aria-label="Toggle navbar menu">
+              <i class="fa fa-caret-down d-collapsed text-grey-m1 text-80"></i>
+              <i class="fa fa-caret-up d-n-collapsed text-grey-m1 text-80"></i>
+
+              <i class="fa fa-user text-orange-d1 ml-2"></i>
+            </button><!-- mobile navbar toggler button -->
+
+
+            <div class="navbar-menu collapse navbar-collapse navbar-backdrop " id="navbarMenu2-light">
+              <div class="navbar-nav">
+                <ul class="nav">
+
+                  <li class="nav-item dropdown px-lg-2 d-lg-flex flex-column justify-content-center">
+                    <a class="d-none d-lg-block h-auto btn btn-outline-blue btn-bold radius-round border-2 dropdown-toggle px-2 px-xl-3" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                      Login
+                    </a>
+
+                    <a class="d-lg-none nav-link dropdown-toggle" data-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">
+                      <i class="fa fa-caret-right bgc-blue radius-round text-white py-2 px-3 mr-2"></i>
+                      Login
+                    </a>
+
+                    <div style="width: 20rem;" data-display="static" class="dropdown-menu dropdown-menu-right overflow-hidden dropdown-animated animated-2 shadow radius-1 p-0 brc-primary-m3 mt-lg-n1 mr-lg-n2">
+                      <!-- login dialog -->
+                      <h4 class="text-120 mb-3 text-secondary-d3 px-3 mt-3 mb-2">Please enter your details</h4>
+                      <hr class="border-dotted brc-default-l2" />
+                      <form class="dropdown-clickable text-grey-d2">
+                        <div class="dropdown-body my-25">
+                          <div class="form-group mx-3">
+                            <div class="d-flex align-items-center input-floating-label text-blue-m1 brc-blue-m2">
+                              <input placeholder="Username" type="text" class="form-control pr-4 shadow-none" autocomplete="off" />
+                              <i class="fa fa-user text-grey-m2 ml-n4"></i>
+                              <label class="floating-label text-grey-l1 ml-n3">Username</label>
+                            </div>
+                          </div>
+
+                          <div class="form-group mx-3">
+                            <div class="d-flex align-items-center input-floating-label text-blue-m1 brc-blue-m2">
+                              <input placeholder="Password" type="password" class="form-control pr-4 shadow-none" autocomplete="off" />
+                              <i class="fa fa-key text-grey-m2 ml-n4"></i>
+                              <label class="floating-label text-grey-l1 ml-n3">Password</label>
+                            </div>
+                          </div>
+
+                          <div class="mx-3">
+                            <label class="d-inline-block mt-2 text-secondary-d2">
+                              <input type="checkbox" class="mr-1" />
+                              Remember me
+                            </label>
+                          </div>
+                        </div>
+
+                        <div class="dropdown-footer text-center py-25 bgc-default-l4 border-t-1 brc-default-l2">
+                          <button type="button" class="btn px-4 py-15 text-95 btn-blue" data-dismiss="dropdown">
+                            Login
+                          </button>
+
+                          <button type="button" class="btn px-25 py-15 text-95 btn-outline-green btn-bgc-white">
+                            Register
+                          </button>
+                        </div>
+                      </form>
+                    </div>
+                  </li>
+
+
+                  <li class="nav-item dropdown border-l-1 brc-secondary-l2">
+                    <a href="#" class="nav-link dropdown-toggle px-lg-3" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                      <i class="text-140 fa fa-search text-grey-m1"></i>
+                      <span class="d-lg-none ml-2 text-blue-d1">Open Search</span>
+                    </a>
+                    <div style="width: 20rem;" data-display="static" class="dropdown-menu dropdown-menu-right dropdown-caret dropdown-animated animated-2 shadow radius-1 p-0  border-1 brc-primary-m3 mt-lg-n1 mr-lg-n2">
+                      <form class="dropdown-clickable text-grey-d2">
+                        <div class="dropdown-body my-25">
+                          <div class="px-2 px-md-3">
+                            <input type="text" class="form-control shadow-none m-0" placeholder="Enter Keywords to Search ..." />
+                          </div>
+                        </div>
+
+                        <div class="dropdown-footer py-2 text-center pos-rel border-t-1 brc-secondary-l2">
+                          <button type="button" class="btn px-4 btn-sm btn-primary" data-dismiss="dropdown">Find</button>
+                          <button type="reset" class="btn btn-sm btn-outline-secondary">Clear</button>
+                        </div>
+                      </form>
+                    </div>
+                  </li>
+
+
+                  <li class="nav-item border-l-1 brc-secondary-l2">
+                    <a href="#" class="nav-link">
+                      <i class="text-140 far fa-heart text-purple-m1"></i>
+                      <span class="d-lg-none ml-2 text-purple-d1">
+                              Bookmark
+                          </span>
+                    </a>
+                  </li>
+
+                  <li class="nav-item px-3 border-l-1 brc-secondary-l2">
+                    <span class="d-flex h-100 align-items-center text-grey-d1 py-3">
+                          <i class="fa fa-phone fa-flip-horizontal text-125 text-success-m1 mr-1"></i>
+                          
+                          <span class="text-90 ml-1 ml-lg-0 d-lg-none d-xl-inline-block">
+                              CALL NOW
+                          </span>
+
+                    <span class="ml-1 text-600 text-grey-d3 letter-spacing-1 d-lg-none d-xl-inline-block">
+                              11-22-33
+                          </span>
+                    </span>
+                  </li>
+
+                </ul>
+              </div>
+            </div><!-- .navbar-menu -->
+
+
+          </div><!-- /.container -->
+        </div><!-- /.navbar-inner -->
+      </nav>
+      <div class="main-container bgc-white">
+
+        <div role="main" class="main-content">
+          <div class="page-content p-0">
+            <!-- the page intro for dark theme -->
+            <div id="page-intro-dark" class="page-intro pos-rel navbar-darkblue py-2 pt-xl-4 py-xl-5 text-white">
+
+              <!-- some random circles -->
+              <div class="d-none d-lg-block">
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.16;width:4px; height:4px; top:30%; left:85%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.2;width:6px; height:6px; top:91%; left:15%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.3;width:8px; height:8px; top:1%; left:87%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.24;width:6px; height:6px; top:0%; left:70%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.17;width:16px; height:16px; top:79%; left:20%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.35;width:6px; height:6px; top:10%; left:0%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.17;width:14px; height:14px; top:16%; left:87%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.15;width:17px; height:17px; top:82%; left:71%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.2;width:12px; height:12px; top:17%; left:92%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.19;width:12px; height:12px; top:44%; left:64%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.27;width:11px; height:11px; top:43%; left:89%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.18;width:9px; height:9px; top:55%; left:25%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.38;width:10px; height:10px; top:5%; left:71%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.11;width:9px; height:9px; top:62%; left:22%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.39;width:18px; height:18px; top:47%; left:3%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.18;width:6px; height:6px; top:12%; left:20%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.34;width:10px; height:10px; top:97%; left:95%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.33;width:7px; height:7px; top:74%; left:87%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.17;width:7px; height:7px; top:84%; left:72%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.14;width:9px; height:9px; top:7%; left:23%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.39;width:15px; height:15px; top:94%; left:91%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.28;width:14px; height:14px; top:60%; left:83%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.3;width:15px; height:15px; top:65%; left:66%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.1;width:7px; height:7px; top:3%; left:95%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.39;width:10px; height:10px; top:20%; left:53%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.14;width:13px; height:13px; top:13%; left:77%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.38;width:13px; height:13px; top:76%; left:13%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.19;width:16px; height:16px; top:9%; left:42%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.21;width:16px; height:16px; top:37%; left:69%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.11;width:4px; height:4px; top:21%; left:95%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.16;width:10px; height:10px; top:76%; left:74%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.16;width:17px; height:17px; top:9%; left:88%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.21;width:15px; height:15px; top:79%; left:131%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.37;width:14px; height:14px; top:94%; left:8%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.2;width:9px; height:9px; top:65%; left:87%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.1;width:16px; height:16px; top:4%; left:93%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.32;width:18px; height:18px; top:36%; left:81%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.35;width:7px; height:7px; top:0%; left:21%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.22;width:11px; height:11px; top:69%; left:82%;"></div>
+                <div class="pos-abs bgc-white radius-round" style="opacity: 0.32;width:6px; height:6px; top:68%; left:79%;"></div>
+              </div>
+
+
+              <div class="row container container-plus mx-auto mt-3 mb-5">
+                <div class="col-12 col-md-7 d-flex flex-column justify-content-center text-center" data-aos="fade-right" data-aos-delay="100">
+                  <h1 class="align-self-center">
+                    <span class="text-110 text-yellow-l3">
+                BARANGAY E-SERVICES
+            </span>
+
+                    <span class="text-90">
+                Kiosk
+            </span>
+                  </h1>
+
+                  <!-- <h4 class="my-3 text-white text-120">
+                    Start using this amazing app and see instant results!
+                  </h4>
+
+                  <h6 class="my-3 text-105  px-3 radius-3px">
+                    Or put a slideshow here ...
+                  </h6>
+
+
+                  <div class="mt-3 row justify-content-center align-items-center">
+                    <div class="col-12 col-sm-6 col-lg-5 col-xl-4 pos-rel">
+                      <i class="fa fa-hand-point-right fa-2x position-l ml-n4 mt-2"></i>
+                      <select autocomplete="off" class="no-border theme-select form-control ace-select border-1 brc-white-tp9 shadow-none bgc-white-tp10 bgc-h-black-tp10 text-white text-600 h-auto">
+                        <option value="" class="text-600">Change Theme/Color</option>
+                        <option value="" class="text-secondary-l3">_______________________</option>
+                        <option value="darkblue" class="text-primary-d1 text-600">Blue</option>
+                        <option value="teal" class="text-green-d1 text-600">Green</option>
+                        <option value="purple" class="text-purple-d1 text-600">Purple</option>
+                        <option value="" class="text-secondary-l3">_______________________</option>
+                        <option value="light" class="bgc-primary-l3">Light</option>
+                        <option value="white">White</option>
+                      </select>
+                    </div>
+                  </div> -->
+
+
+                </div><!-- /.col -->
+
+
+                <div class="col-12 col-md-5 order-first order-md-last mb-4 mb-md-0" data-aos="fade-left">
+                  <img alt="Product Image" src="assets/image/landing/preview.png" class="w-90 1mx-auto" />
+                </div><!-- /.col -->
+              </div><!-- /.row -->
+
+            </div><!-- /#page-intro-dark -->
+
+
+
+
+            <!-- the page intro for light theme -->
+            <div id="page-intro-light" class="d-none page-intro pos-rel bgc-primary-l4 py-2 pt-xl-4 py-xl-5 overflow-hidden">
+
+              <!-- some random shapes -->
+              <div class="d-none d-lg-block">
+                <div class="pos-abs bgc-primary radius-round" style="opacity: 0.25;width:17px; height:17px; top:89%; left:90%;"></div>
+                <div class="pos-abs bgc-primary radius-round" style="opacity: 0.36;width:15px; height:15px; top:20%; left:61%;"></div>
+                <div class="pos-abs bgc-green radius-round" style="opacity: 0.38;width:10px; height:10px; top:78%; left:93%;"></div>
+                <div class="pos-abs bgc-primary radius-round" style="opacity: 0.2;width:12px; height:12px; top:13%; left:64%;"></div>
+                <div class="pos-abs bgc-primary radius-round" style="opacity: 0.37;width:18px; height:18px; top:27%; left:88%;"></div>
+                <div class="pos-abs bgc-green radius-round" style="opacity: 0.31;width:15px; height:15px; top:32%; left:56%;"></div>
+                <div class="pos-abs bgc-primary radius-round" style="opacity: 0.34;width:16px; height:16px; top:35%; left:90%;"></div>
+                <div class="pos-abs bgc-green radius-round" style="opacity: 0.36;width:17px; height:17px; top:76%; left:32%;"></div>
+                <div class="pos-abs bgc-green radius-round" style="opacity: 0.3;width:14px; height:14px; top:16%; left:91%;"></div>
+                <div class="pos-abs bgc-green radius-2px" style="opacity: 0.25;width:17px; height:17px; top:67%; left:96%; transform: rotate(355deg)"></div>
+                <div class="pos-abs bgc-primary radius-2px" style="opacity: 0.39;width:19px; height:19px; top:63%; left:58%; transform: rotate(325deg)"></div>
+                <div class="pos-abs bgc-orange radius-2px" style="opacity: 0.26;width:23px; height:23px; top:49%; left:58%; transform: rotate(280deg)"></div>
+                <div class="pos-abs bgc-primary radius-2px" style="opacity: 0.27;width:12px; height:12px; top:57%; left:92%; transform: rotate(354deg)"></div>
+                <div class="pos-abs brc-primary shape-triangle radius-1" style="opacity: 0.39;border-width:0 17px 27px 17px; top:14%; left:63%; transform: rotate(130deg)"></div>
+                <div class="pos-abs brc-green shape-triangle radius-1" style="opacity: 0.22;border-width:0 12px 19px 12px; top:15%; left:97%; transform: rotate(346deg)"></div>
+                <div class="pos-abs brc-orange shape-triangle radius-1" style="opacity: 0.35;border-width:0 19px 30px 19px; top:69%; left:82%; transform: rotate(319deg)"></div>
+                <div class="pos-abs brc-green shape-triangle radius-1" style="opacity: 0.31;border-width:0 19px 30px 19px; top:6%; left:29%; transform: rotate(59deg);"></div>
+                <div class="pos-abs brc-orange shape-triangle radius-1" style="opacity: 0.21;border-width:0 14px 22px 14px; top:57%; left:95%; transform: rotate(333deg)"></div>
+                <div class="pos-abs brc-primary shape-triangle radius-1" style="opacity: 0.24;border-width:0 16px 25px 16px; top:46%; left:50%; transform: rotate(33deg)"></div>
+                <div class="pos-abs bgc-primary radius-round" style="opacity: 0.29;width:18px; height:18px; top:11%; left:78%;"></div>
+                <div class="pos-abs bgc-green radius-round" style="opacity: 0.34;width:11px; height:11px; top:10%; left:73%;"></div>
+                <div class="pos-abs bgc-orange radius-round" style="opacity: 0.31;width:17px; height:17px; top:39%; left:92%;"></div>
+                <div class="pos-abs bgc-orange radius-2px" style="opacity: 0.38;width:19px; height:19px; top:79%; left:14%; transform: rotate(339deg)"></div>
+                <div class="pos-abs bgc-primary radius-round" style="opacity: 0.21;width:14px; height:14px; top:85%; left:14%;"></div>
+                <div class="pos-abs bgc-green radius-round" style="opacity: 0.27;width:11px; height:11px; top:44%; left:15%;"></div>
+                <div class="pos-abs bgc-primary radius-2px" style="opacity: 0.25;width:13px; height:13px; top:32%; left:13%; transform: rotate(331deg)"></div>
+              </div>
+
+
+              <div class="row container container-plus mx-auto mt-4 mb-5">
+                <div class="col-12 col-md-7 d-flex flex-column justify-content-center text-center" data-aos="fade-right" data-aos-delay="100">
+                  <h1 class="text-dark-m2 pb-2 align-self-center">
+                    <span class="text-blue-d3">
+                Our tech
+            </span>
+
+                    <span class="text-90">
+                makes your life easier...
+            </span>
+                  </h1>
+
+                  <h4 class="my-3 text-dark-tp2">
+                    Start using this amazing app and see instant results!
+                  </h4>
+
+                  <h6 class="my-3 bgc-blue-d2 text-120 text-white align-self-center p-2 radius-3px">
+                    Or put a slideshow here ...
+                  </h6>
+
+                  <div class="mt-1 mb-3">
+                    <div class="text-uppercase text-600 text-95 text-dark-m3 mb-1">
+                      Get it from
+                    </div>
+
+                    <a href="#" class="no-underline">
+                      <img alt="Google Play Button" src="assets/image/landing/google-play-badge.png" width="180" />
+                    </a>
+
+                    <a href="#" class="no-underline">
+                      <img alt="Apple Store Button" src="assets/image/landing/app-store-badge.svg" width="145" />
+                    </a>
+                  </div>
+
+                  <div class="mt-0 form-group">
+                    <select autocomplete="off" class="theme-select col-12 col-sm-6 col-lg-5 col-xl-4 mx-auto form-control ace-select border-1 bgc-white brc-info-m1 text-dark-m3 h-auto py-1">
+                      <option value="" class="text-600">Change Theme/Color</option>
+                      <option value="" class="text-secondary-l3">_______________________</option>
+                      <option value="darkblue" class="text-primary-d1 text-600">Blue</option>
+                      <option value="teal" class="text-green-d1 text-600">Green</option>
+                      <option value="purple" class="text-purple-d1 text-600">Purple</option>
+                      <option value="" class="text-secondary-l3">_______________________</option>
+                      <option value="light" class="bgc-primary-l3">Light</option>
+                      <option value="white">White</option>
+                    </select>
+                  </div>
+                </div><!-- /.col -->
+
+                <div class="col-12 col-md-5 order-first order-md-last mb-4 mb-md-0" data-aos="fade-left">
+                  <img alt="Product Image" src="assets/image/landing/preview.png" class="w-90 1mx-auto" />
+                </div><!-- /.col -->
+              </div><!-- /.row -->
+
+            </div><!-- /#page-intro-light -->
+
+
+
+
+            <div class="bgc-white">
+              <!-- or use a different color -->
+
+              <div class="container container-plus pos-rel mt-n5 text-center py-5">
+
+                <div class="row mt-n4">
+                  <div class="col-12 col-lg-10 col-xl-8 mx-auto"><div class="mt-45">
+                  <div class="card-header p-25 m-0 brc-dark-l3">
+                    <ul class="w-100 nav nav-fill nav-tabs nav-tabs-simple nav-tabs-static nav-tabs-scroll border-0 px-1 px-md-0" role="tablist">
+                      <li class="nav-item mr-1px mb-0">
+                        <a data-toggle="tab" href="#home12" id="home12-tab-btn" class="border-1 btn btn-outline-light btn-h-light-blue btn-a-blue active" role="tab" aria-selected="true">
+                          <i class="fa fa-home text-105 mr-3px"></i>
+                          Make Document
+                        </a>
+                      </li>
+
+                      <li class="nav-item mx-1px mb-0">
+                        <a data-toggle="tab" href="#profile12" id="profile12-tab-btn" class="border-1 btn btn-outline-light btn-h-light-purple btn-a-purple" role="tab" aria-selected="false">
+                          <i class="fa fa-user text-105 mr-3px"></i>
+                          Print Document
+                        </a>
+                      </li>
+
+
+                    </ul>
+                  </div>
+
+                  <div class="card-body p-0">
+                    <div class="tab-content tab-sliding px-0 text-grey-d3 border-0">
+                      <div class="tab-pane show px-25 active" id="home12" role="tabpanel" aria-labelledby="home12-tab-btn"><div class="row my-4">
+                      <!-- features -->
+                      <div  class="col-12 col-md-4 mb-4 mb-md-0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="300">
+                        <div type="button" data-toggle="modal" data-target="#BarangayClearanceModal" class="btn btn-white feature-item radius-2 bgc-white shadow-1 p-4 h-100">
+                          <div class="d-inline-block pos-rel text-center py-2 px-3 text-150">
+                            <!-- the lines beneath icon -->
+                            <div class="rotate-n45 brc-purple-m4 border-t-2 w-75 position-tl mt-35 mr-1"></div>
+                            <div class="rotate-n45 brc-purple-m4 border-t-3 w-90 position-br mr-1 mb-425"></div>
+                            <div class="rotate-n45 brc-purple-m4 border-t-2 w-90 position-bl mb-4 ml-35"></div>
+
+                            <i class="fa fa-rocket fa-2x text-purple-d1 pos-rel"></i>
+                          </div>
+
+                          <h3 class="text-secondary-d3 text-160 my-3">
+                            Barangay Clearance
+                          </h3>
+
+                          <p class="text-dark-m3">
+                            Lorem ipsum dolor sit amet, consectetur adipisicing elit...
+                          </p>
+                          
+                        </div>
+                      </div>
+
+
+                      <div class="col-12 col-md-4 mb-4 mb-md-0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="450">
+                        <div type="button" data-toggle="modal" data-target="#CertificateOfIndigencyModal" class="btn btn-white feature-item radius-2 bgc-white shadow-1 p-4 h-100">
+                          <div class="d-inline-block pos-rel text-center p-2 text-150">
+                            <!-- the lines beneath icon -->
+                            <div class="brc-blue-m4 border-t-2 w-75 position-tl mt-3 ml-n2"></div>
+                            <div class="brc-blue-m4 border-t-3 w-90 position-lc ml-n1 mt-n2"></div>
+                            <div class="brc-blue-m4 border-t-2 w-90 position-bl mb-4 ml-n3"></div>
+
+                            <i class="fa fa-running fa-2x text-blue-d1 pos-rel"></i>
+                          </div>
+
+                          <h3 class="text-secondary-d3 text-160 my-3">
+                            Certificate of Indigency
+                          </h3>
+
+                          <p class="text-dark-m3">
+                            Praesent commodo cursus magna, vel scelerisque nisl consectetur...
+                          </p>
+                        </div>
+                      </div>
+
+
+                      <div class="col-12 col-md-4 mb-4 mb-md-0 aos-init aos-animate" data-aos="fade-up" data-aos-delay="600">
+                        <div type="button" data-toggle="modal" data-target="#CertificateOfResidencyModal" class="btn btn-white feature-item radius-2 bgc-white shadow-1 p-4 h-100">
+                          <div class="d-inline-block text-center p-2 text-150 pos-rel">
+                            <!-- the circles beneath icon -->
+                            <div class="brc-orange-m4 border-2 w-3 h-3 radius-round position-tl mt-2 ml-n1"></div>
+                            <div class="brc-orange-m4 border-2 w-2 h-2 radius-round position-tr mt-n1 ml-n1"></div>
+                            <div class="brc-orange-m4 border-2 w-4 h-4 radius-round position-br mb-2"></div>
+
+                            <i class="fa fa-key fa-2x text-orange pos-rel"></i>
+                          </div>
+
+                          <h3 class="text-secondary-d3 text-160 my-3">
+                            Certificate of Residency
+                          </h3>
+
+                          <p class="text-dark-m3">
+                            Nulla vitae elit libero, a pharetra augue mollis interdum...
+                          </p>
+                        </div>
+                      </div>
+
+                    </div></div>
+
+                      <div class="tab-pane px-25" id="profile12" role="tabpanel" aria-labelledby="profile12-tab-btn">
+                        <div class="card-body">
+                          <i class="ace-icon fa fa-spinner fa-spin orange bigger-125"></i>
+                      <label for="form-field-mask-1">
+                        Document Printing... <i class="fa fa-print text-success-m2 ml-2"></i>
+                      </label>
+
+                      <div class="input-group input-group-fade">
+                        <input type="text" class="form-control form-control-lg" id="form-field-mask-4" readonly="" value="5453">
+                        <div class="input-group-append">
+                          <button class="btn btn-outline-default btn-bold" type="button">Verify</button>
+                        </div>
+                      </div>
+
+                    </div>
+                      </div>
+
+                      <div class="tab-pane px-25" id="more12" role="tabpanel" aria-labelledby="more12-tab-btn">
+                        Etsy mixtape wayfarers, ethical wes anderson tofu before they sold out mcsweeney's organic lomo retro fanny pack lo-fi farm-to-table readymade. Messenger bag gentrify pitchfork tattooed craft beer, iphone skateboard locavore carles etsy salvia banksy hoodie helvetica.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                    <!-- /.row -->
+                  </div><!-- /.col -->
+                </div><!-- /.row -->
+
+              </div>
+            </div>
+
+
+
+
+
+
+
+
+            <div class="navbar-darkblue pos-rel">
+              <div class="container container-plus py-5 px-lg-5">
+                <div class="row">
+                  <div class="col-lg-6 col-xl-5 mx-auto" data-aos="fade-up">
+                    <h3 class="text-white text-center text-180 mb-3">
+                      Contact us
+                    </h3>
+
+                    <p class="text-white-tp1 text-center mb-4">
+                      We would like to here from you! <br> @acecompany.com  
+                    </p>
+
+                    <p class="text-white-tp1 text-center mb-4">
+                      
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+
+
+
+
+
+
+
+            <div class="text-center py-4 bgc-primary-l4 border-t-1 brc-primary-l3">
+              <span class="text-dark-m3 text-105">
+        Copyright &copy; 2021 Ace Company
+    </span>
+            </div>
+
+
+
+            <div class="footer-tools">
+              <a href="#" class="btn-scroll-up btn btn-dark px-25 py-2 text-95 border-2 radius-round mb-2 mr-2">
+                <i class="fa fa-arrow-up w-2 h-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- modals -->
+     <div class="modal fade" id="BarangayClearanceModal" tabindex="-1" aria-labelledby="exampleModalLabel" style="display: none;" aria-hidden="true">
+              <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h5 class="modal-title text-primary-d3" id="exampleModalLabel">
+                      Confirmation
+                    </h5>
+
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">×</span>
+                    </button>
+                  </div>
+
+                  <div class="modal-body">
+                    You are about to make a Barangay Clearance Document.
+                    <br>
+                  </div>
+
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary px-4" data-dismiss="modal">
+                      Close
+                    </button>
+
+                    <button type="button" class="btn btn-primary">
+                      Confirm
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal fade" id="CertificateOfIndigencyModal" tabindex="-1" aria-labelledby="exampleModalLabel" style="display: none;" aria-hidden="true">
+              <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h5 class="modal-title text-primary-d3" id="exampleModalLabel">
+                      Confirmation
+                    </h5>
+
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">×</span>
+                    </button>
+                  </div>
+
+                  <div class="modal-body">
+                    You are about to make a Certificate of Indigency Document.
+                    <br>
+                  </div>
+
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary px-4" data-dismiss="modal">
+                      Close
+                    </button>
+
+                    <button type="button" class="btn btn-primary">
+                      Confirm
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="modal fade" id="CertificateOfResidencyModal" tabindex="-1" aria-labelledby="exampleModalLabel" style="display: none;" aria-hidden="true">
+              <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h5 class="modal-title text-primary-d3" id="exampleModalLabel">
+                      Confirmation
+                    </h5>
+
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">×</span>
+                    </button>
+                  </div>
+
+                  <div class="modal-body">
+                    You are about to make a Certificate of Residency Document.
+                    <br>
+                  </div>
+
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary px-4" data-dismiss="modal">
+                      Close
+                    </button>
+
+                    <button type="button" class="btn btn-primary">
+                      Confirm
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+    <!-- include common vendor scripts used in demo pages -->
+    <script src="node_modules/jquery/dist/jquery.js"></script>
+    <script src="node_modules/popper.js/dist/umd/popper.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
+
+
+    <!-- include vendor scripts used in "Landing Page 1" page. see "/views//pages/partials/landing-page-1/@vendor-scripts.hbs" -->
+    <script src="node_modules/aos/dist/aos.js"></script>
+
+
+    <!-- include ace.js -->
+    <script src="dist/js/ace.js"></script>
+
+
+
+    <!-- demo.js is only for Ace's demo and you shouldn't use it -->
+    <script src="app/browser/demo.html"></script>
+
+
+
+    <!-- "Landing Page 1" page script to enable its demo functionality -->
+    <script src="views/pages/landing-page-1/%40page-script.js"></script>
+  </body>
+
+
+<!-- Mirrored from www.xn--b3c3da.com/haclc/landing-page-1.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 09 Nov 2022 02:08:04 GMT -->
+</html>
